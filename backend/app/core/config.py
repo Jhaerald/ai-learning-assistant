@@ -9,3 +9,6 @@ LLM_BASE_URL = os.getenv("OPENAI_BASE_URL") or None
 
 if not LLM_API_KEY:
     raise ValueError("LLM_API_KEY is missing. Check backend/.env")
+
+if not EMBEDDING_API_KEY:
+    raise ValueError("EMBEDDING_API_KEY is missing. Check backend/.env")
